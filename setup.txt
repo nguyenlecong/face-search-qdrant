@@ -1,0 +1,9 @@
+env:
+    - install Dokcer
+    - install C++ buildtool
+    - pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+    - pip install -r requirements.txt
+run:
+    - docker run -p 6333:6333 qdrant/qdrant
+    - python index.py
+    - streamlit run app.py

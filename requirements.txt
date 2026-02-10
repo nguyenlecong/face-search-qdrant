@@ -1,0 +1,4 @@
+onnxruntime-gpu
+insightface
+qdrant-client
+streamlit
